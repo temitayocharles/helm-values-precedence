@@ -1,0 +1,5 @@
+# Retained for reference from a migration rehearsal.
+image:
+  tag: "1.36.1"
+app:
+  profile: preview

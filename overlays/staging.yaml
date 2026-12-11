@@ -1,0 +1,5 @@
+# The approved configuration for the fictional staging environment.
+image:
+  tag: "1.37.0"
+app:
+  profile: staging

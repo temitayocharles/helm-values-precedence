@@ -1,0 +1,5 @@
+apiVersion: v2
+name: quartz-status
+description: A fictional status page used in an isolated Helm exercise
+type: application
+version: 0.1.0
